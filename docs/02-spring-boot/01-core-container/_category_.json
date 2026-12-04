@@ -1,0 +1,8 @@
+{
+  "label": "Core Container & Setup",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "From servlets to Spring Boot: project setup, Maven, annotations, beans, dependency injection and scopes."
+  }
+}

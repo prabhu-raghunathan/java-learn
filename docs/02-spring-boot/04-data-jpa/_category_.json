@@ -1,0 +1,8 @@
+{
+  "label": "Data and JPA",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "JPA and Hibernate architecture, entities, associations, queries, specifications, ID generation, schema management and caching."
+  }
+}
